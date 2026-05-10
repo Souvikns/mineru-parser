@@ -1,0 +1,7 @@
+.github/
+tests/
+*.test.ts
+v1.json
+v2.json
+tsconfig.json
+tsconfig.build.json

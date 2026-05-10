@@ -1,12 +1,53 @@
 {
   "name": "mineru-parser",
-  "module": "index.ts",
+  "version": "0.1.0",
+  "description": "Parse MinerU PDF extraction JSON output into clean Markdown",
   "type": "module",
-  "private": true,
-  "devDependencies": {
-    "@types/bun": "latest"
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
   },
-  "peerDependencies": {
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "pdf",
+    "parser",
+    "markdown",
+    "mineru",
+    "pdf-to-markdown",
+    "document-parser"
+  ],
+  "author": "Souvik De <souvikde.tech@gmail.com> (https://github.com/Souvikns)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Souvikns/mineru-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Souvikns/mineru-parser/issues"
+  },
+  "homepage": "https://github.com/Souvikns/mineru-parser#readme",
+  "devDependencies": {
+    "@types/bun": "latest",
     "typescript": "^5"
   }
 }

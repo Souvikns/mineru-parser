@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "outDir": "./dist",
+    "rootDir": ".",
+    "allowImportingTsExtensions": false
+  },
+  "include": ["v1.ts", "v2.ts", "index.ts"],
+  "exclude": ["**/*.test.ts", "v1.json", "v2.json", "dist"]
+}
